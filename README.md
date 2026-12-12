@@ -1,7 +1,7 @@
 soupault-website
 ================
 
-The source of the [soupault.app](https://soupault.app) website.
+The source of the [soupault.net](https://soupault.net) website.
 
 If you want to play with it to learn how it works and build a local copy,
 you will need Soupault 5.0.0 or newer and the following external tools:
