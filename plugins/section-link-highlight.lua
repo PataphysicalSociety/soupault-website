@@ -3,7 +3,7 @@
 -- It assumes you are using relative links
 --
 -- Sample configuration:
--- [plugins.active-link-hightlight]
+-- [plugins.active-link-highlight]
 --   active_link_class = "active"
 --   nav_menu_selector = "nav"
 --
@@ -52,7 +52,7 @@ while links[index] do
     href = Regex.replace_all(href, "\\/+", "\\/")
 
     -- Edge case: the / link that becomes "" after normalization
-    -- Anything would match the empty string and higlight all links,
+    -- Anything would match the empty string and highlight all links,
     -- so we handle this case explicitly
     if ((page_url == "") and (href == ""))
       or ((href ~= "") and Regex.match(page_url, "^" .. href))

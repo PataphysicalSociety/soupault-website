@@ -54,7 +54,7 @@ end
 
 ## Global data shared between all plugins and hooks
 
-There was already `peristent_data` variable that plugins could use to preserve data — for example,
+There was already `persistent_data` variable that plugins could use to preserve data — for example,
 to calculate the total reading time of all pages and output it on a specific page.
 
 However, there was no way for plugins and hooks to share any data. For example, suppose you want to profile

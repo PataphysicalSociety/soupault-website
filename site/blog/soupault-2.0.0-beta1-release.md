@@ -98,7 +98,7 @@ You can replicate the old defaults with this:
 
 The following options were *removed*: `use_default_view`, `index_item_template`, `index_processor`. There is no default view anymore.
 
-Old versions automatically sorted index entires by the built-in `date` field. Now there is no built-in `date` field, but it’s possible
+Old versions automatically sorted index entries by the built-in `date` field. Now there is no built-in `date` field, but it’s possible
 to sort the index by _any_ field you define.
 
 Thus, the `newest_entries_first` option was renamed to `sort_descending`. Since it’s possible to sort by a field that logically isn’t a date,
@@ -111,7 +111,7 @@ How do you specify which field to sort by? With a `sort_by` option, of course.
 For some tasks, a template processor is really the best tool. People sometimes use them even in client-site JavaScript code.
 
 To make it possible to render the side index without resorting to an external script, I originally added an `index_item_template`
-option that took a [Mustache](https://mustache.github.io/) template. Mustache is logic-less, which makes it simple and lighweight,
+option that took a [Mustache](https://mustache.github.io/) template. Mustache is logic-less, which makes it simple and lightweight,
 but also limits what you can do.
 
 Sometimes complete lack of conditionals or filters is way too limiting. Not long ago, [Tyrone](https://tyrone.zone/) asked me if it’s possible to replace

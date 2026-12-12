@@ -42,7 +42,7 @@ with multi-core support _in practice_. Theoretically, they must always be locked
 saves anything in a persistent variable cannot run in more than one thread. However, since the order of page processing is not deterministic,
 plugins don't actually have reasons to _read_ those variables _at arbitrary moments in time_.
 It may be possible to design a persistent variable API so that they can only be updated when a plugin runs on content pages
-and can only be read when it runs on index pages. Whether this is worthwhile or more trouble thant it's worth is debatable.
+and can only be read when it runs on index pages. Whether this is worthwhile or more trouble than it's worth is debatable.
 
 In any case, it's not an issue for the nearest months. For now soupault effectively goes to maintenance mode.
 I will certainly respond to bug reports, and I'll be happy to receive feature requests and patches! I will also make small releases

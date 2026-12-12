@@ -141,7 +141,7 @@ It’s also possible to write a string to a file with `Sys.write_file` (if anyon
 ## Multiple page templates
 
 It’s now possible to use different page templates for different sections/pages. In soupault’s terminology, a "page template" is simply a HTML pages without content
-where content is inserted, using a CSS selector query to find the element where to inser it.
+where content is inserted, using a CSS selector query to find the element where to insert it.
 
 ```toml
 [settings]

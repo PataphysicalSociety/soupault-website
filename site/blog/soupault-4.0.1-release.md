@@ -6,7 +6,7 @@
 Soupault 4.0.1 is available for download from <a href="https://files.baturin.org/software/soupault/4.0.1">my own server</a>
 and from <a href="https://github.com/PataphysicalSociety/soupault/releases/tag/4.0.1">GitHub releases</a>.
 It's a small maintenance release that fixes two bugs: one introduced by the post-index hook implementation,
-and another one in indexing withhout clean URLs.
+and another one in indexing without clean URLs.
 </p>
 
 ## Correct URL field for pages when `clean_urls = false`

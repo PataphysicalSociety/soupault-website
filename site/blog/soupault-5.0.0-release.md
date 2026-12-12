@@ -45,7 +45,7 @@ Here's what's gone now:
   It should have no effect on any websites — just remove the option.
 * There is no separate `post-save` hook anymore. If you used it, move the code to the `save` hook instead.
 * There is no way to make the `post-index` hook tell soupault to stop processing a page anymore
-  (previously that was possble to do by setting the undocumented `ingore_page` variable).
+  (previously that was possible to do by setting the undocumented `ignore_page` variable).
   The motivation for that feature was to give people a way to use a page purely as a data source,
   but you can do the same by loading a CSV/JSON/TOML/YAML file in your Lua plugin code instead.
 * `persistent_data` and `global_data` variables are no longer available in the plugin environment.
@@ -347,7 +347,7 @@ doesn't use any APIs specific to new Windows versions, but not impossible.
 * If the `pre-process` hook modifies the path of a leaf	bundle,	
   its child asset paths	are adjusted accordingly (GitHub issue #63).
 * `soupault --show-effective-config` now correctly updates values
-  that are overridden by commmand line options or internal processes.
+  that are overridden by command line options or internal processes.
 
 ## What's next?
 

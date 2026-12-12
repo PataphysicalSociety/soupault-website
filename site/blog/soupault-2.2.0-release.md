@@ -41,7 +41,7 @@ Third, syntax errors in template strings cause a proper error message rather tha
 
 ### Custom options table
 
-Some people asked if there’s a way to share settings betweeen multiple plugins. Until this version, there was no way to do that.
+Some people asked if there’s a way to share settings between multiple plugins. Until this version, there was no way to do that.
 You couldn’t put custom options in built-in tables like `[settings]`, because they have a pre-determined list
 of allowed options and invalid options cause errors.
 

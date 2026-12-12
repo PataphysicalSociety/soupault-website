@@ -13,7 +13,7 @@ to strip tags from individual index fields.
 
 Index extraction is now enabled by default in generator mode and always still disabled in the HTML (post-)processor mode,
 so the old `index.index = <true|false>` option has no effect now. I'll leave it for compatibility with older releases
-for the forseeable future, not to break anyone's configs.
+for the foreseeable future, not to break anyone's configs.
 
 ## New features
 
@@ -79,7 +79,7 @@ Now there's a simple way to specify that behavior for individual fields:
 [index.fields.excerpt]
   selector = ["p.excerpt", "p"]
 
-  # But want to keep them in post exerpts
+  # But want to keep them in post excerpts
   strip_tags = false
 ```
 

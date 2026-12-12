@@ -21,7 +21,7 @@ In fact, internally, a lot of code is shared between widget and hook runners.
 
 Still, I forgot one thing — support for limiting hooks to [build profiles](/reference-manual/#build-profiles).
 You could specify that option, simply because you can specify _any_ option in a widget or a hook
-(so that Lua plugins can definte their own options), but it wouldn't have any effect.
+(so that Lua plugins can define their own options), but it wouldn't have any effect.
 Well, now it does and works exactly like it does for widgets: if you specify `profile = "foo"`
 in a hook, then it will only run if you run `soupault --profile live`.
 
@@ -51,4 +51,3 @@ so if you need just the number, you can get it without using `cut` or `awk`.
 
 * TOML type errors are now correctly handled and prefixed with an error message.
 * Trying to use a list for a boolean option behaves as expected now (`[]` is `false`, any non-empty list is true).
-
