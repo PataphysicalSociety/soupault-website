@@ -3,7 +3,7 @@
 <p>
 Like every static website generator, soupault is a non-interactive program that cannot ask the user what to do if something goes wrong.
 Most errors are caused by configuration mistakes, so the user would want to fix the configuration anyway, rather than make a one-time correction.
-With non-interactice programs, it&apos;s especially important to have a clear mental model of what the program is doing and where it may fail.
+With non-interactive programs, it&apos;s especially important to have a clear mental model of what the program is doing and where it may fail.
 </p>
 <p>For the record, here&apos;s a simplified flowchart of what soupault is doing:</p>
 <img src="/images/soupault_flowchart.png" alt="soupault flowchart" />
@@ -18,7 +18,7 @@ widget, it&apos;s the element where file content is inserted. Usually it&apos;s 
 but when in doubt, you can always consult the <a href="/reference-manual">reference manual</a>.
 </p>
 <p>
-Anyway, why I&apos;m talking about it: it&apos;s important to remember that absense of an element matching the <code>selector</code> option
+Anyway, why I&apos;m talking about it: it&apos;s important to remember that absence of an element matching the <code>selector</code> option
 is <strong>never</strong> considered an error. If soupault cannot find a suitable element for a widget to work with, it assumes you just don&apos;t want that widget
 to run on that page and does nothing.
 </p>

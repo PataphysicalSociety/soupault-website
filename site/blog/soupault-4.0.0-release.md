@@ -33,7 +33,7 @@ Soupault was already the most extensible static site generator
 [available as a native, statically linked executable](https://tvtropes.org/pmwiki/pmwiki.php/Main/OverlyNarrowSuperlative).
 By operating at the HTML element tree level, it made all functionality work the same for any source format,
 and it allows automatically loading any format with [user-defined page preprocessors](/reference-manual/#page-preprocessors).
-By embedding a [Lua interpeter](/reference-manual/#plugin-api), it allows manipulating the page element tree ("DOM") in the same ways as client-side JS
+By embedding a [Lua interpreter](/reference-manual/#plugin-api), it allows manipulating the page element tree ("DOM") in the same ways as client-side JS
 (without interactivity, of course). It can also [pipe element tree nodes through external helpers](/reference-manual/#preprocess-element-widget)
 and inject their output back into the page—in place or in addition to the original node.
 
@@ -134,7 +134,7 @@ to make it work like before.
   index_item_template = '''<div> <a href="{{url}}">{{title}}</a> </div>'''
 ```
 
-The reason for removing its implicit default value is that it continuted to refer to the `{{title}}` field
+The reason for removing its implicit default value is that it continued to refer to the `{{title}}` field
 long after the content model dehardcoding in [soupault 2.0.0](/blog/soupault-2.0.0-beta1-release/).
 The `{{url}}` field is a built-in, one of the technical fields that is guaranteed to be present.
 The `{{title}}` field is a remnant from the built-in content model of soupault 1.x.x

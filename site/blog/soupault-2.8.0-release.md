@@ -38,7 +38,7 @@ and override its options with values from `soupault.conf` if they were defined. 
 but without any defaults in it.
 
 The most annoying manifestation of that problem was that the `config` table as seen from the Lua code
-didn’t have deafult values, it only had what was explicitly set `soupault.conf`. Thus it would be unsafe to try retrieving
+didn’t have default values, it only had what was explicitly set `soupault.conf`. Thus it would be unsafe to try retrieving
 `config["settings"]["site_dir"]` for example: if the user didn’t set it in the config by hand, that operation would return `nil`,
 not `"site"`.
 

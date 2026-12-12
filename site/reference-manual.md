@@ -201,9 +201,9 @@ C:\> soupault --config mysite.toml --site-dir some-input-dir --build-dir some-ot
 
 ### Ignoring files and directories
 
-If you want to ignore certain paths inside the site directory (e.g., exclude auxilliary directories created by third-party tools),
+If you want to ignore certain paths inside the site directory (e.g., exclude auxiliary directories created by third-party tools),
 you can use either `settings.ignore_directories` option to exclude a list of directories with all their subdirectories,
-or use `settings.ignore_path_regexes` to ignore arbitraty patterns.
+or use `settings.ignore_path_regexes` to ignore arbitrary patterns.
 Those options are not mutually exclusive and you can use them both at the same time:
 
 ```toml
@@ -1994,7 +1994,7 @@ Returns the number of element's children (handy for checking if it has any).
 
 ###### <function>HTML.is_empty(elem)</function> (since 4.6.0)
 
-Returns true is `elem` has no child nodes (a shortcut for `HTML.child_cound(elem) == 0`).
+Returns true is `elem` has no child nodes (a shortcut for `HTML.child_count(elem) == 0`).
 
 ##### Node tests
 
@@ -2628,7 +2628,7 @@ Provides functions for communicating with the plugin runner code.
 
 ##### <function>Plugin.fail(message)</function>
 
-Example: `Plugin.fail("Error occured")`
+Example: `Plugin.fail("Error occurred")`
 
 Stops plugin execution immediately and signals an error. Errors raised this way are treated as widget processing errors by soupault, for the purpose of the `settings.strict` option
 (with `settings.strict = true`, it immediately stops the build process and terminates soupault with a non-zero exit code).
@@ -3156,7 +3156,7 @@ using this hook:
   '''
 ```
 
-The `index_entry` variable is provided to give the hook access to auxilliary fields in a uniform way
+The `index_entry` variable is provided to give the hook access to auxiliary fields in a uniform way
 but is not taken back by soupault — all its modifications are ignored (to prevent the hook from interfering with
 those internal fields). If you want to inject new index entry fields, modify the `index_fields` variable.
 

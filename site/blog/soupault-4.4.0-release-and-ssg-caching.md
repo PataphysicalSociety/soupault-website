@@ -74,7 +74,7 @@ Asset processors can't use that approach since soupault has no way to know what 
 when the asset processor changes the file extension, like a Sass compiler),
 and it also needs to support commands with fragile option syntax that makes it impossible to just glue the output file to the end.
 
-If you have any ideas on how to redesign the asset processor configuration to accomodate caching, please share!
+If you have any ideas on how to redesign the asset processor configuration to accommodate caching, please share!
 
 There also isn't a caching API for Lua plugins yet. I may add it in the future, but I'd like to hear from people
 how they want to use it first.

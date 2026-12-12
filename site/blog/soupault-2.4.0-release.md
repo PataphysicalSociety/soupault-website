@@ -6,7 +6,7 @@
 Soupault 2.4.0, the first release of the new year, is available for download from <a href="https://files.baturin.org/software/soupault/2.4.0">my own server</a>
 and from <a href="https://github.com/dmbaturin/soupault/releases/tag/2.4.0">GitHub releases</a>.
 It offers a few bug fixes, new plugin functions (e.g. a new <code>Value.is_nil</code> etc. function family you can use for explicit type checking),
-and new options. Among others, threre’s now an option to mark some directories as "hand-made clean URLs" rather than sections to
+and new options. Among others, there’s now an option to mark some directories as "hand-made clean URLs" rather than sections to
 bundle a page with its assets. At the end there’s a brief discussion of the plans for 2021.
 </p>
 

@@ -35,7 +35,7 @@ If you have any doubts about the authenticity of the key, feel free to contact m
 I've accidentally discovered that if you place a file without an extension in the site directory,
 soupault crashes with an unhandled exception. Since files without extensions are quite rare on the web
 (UNIX executables are usually distributed in tarballs rather than naked), this problem remained
-undiscovered for a while, which made it an even more embarassing find.
+undiscovered for a while, which made it an even more embarrassing find.
 
 The cause was in an unexpected inconsistency
 in the [FileUtils](https://sylvain.le-gall.net/ocaml-fileutils.html) library API:

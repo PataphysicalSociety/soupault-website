@@ -21,7 +21,7 @@ For example, suppose you have footnotes container in your template that looks li
 it would contain something like `<p class="footnote">...`. If not, it would only have the `<hr>` element in it.
 
 Deleting it from pages that don't have any footnotes cannot be done with `only_if_empty`
-because the container has that auxilliary element in it.
+because the container has that auxiliary element in it.
 
 However, with the new option you can make the widget delete the container
 only if nothing inside it matches the selector of actual footnotes.

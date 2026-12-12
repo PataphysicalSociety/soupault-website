@@ -42,7 +42,7 @@ It could offer hosted websited to the its API to create [serverless visitor coun
 and it should only take a simple configuration change, but they don&apos;t seem to care.
 Judging by issue response and PR merge times, it looks like there&apos;s still only one maintainer, too.
 
-If it were to make a next-generation hosting platorm for hobbyists, there are many things that could be done.
+If it were to make a next-generation hosting platform for hobbyists, there are many things that could be done.
 Someone should do it! There can be an option to enable seamless page versioning, using git or mercurial behind the scenes,
 so that casual users can revert pages to previous versions and update them without fear.
 There could be built-in privacy-respecting analytics.
